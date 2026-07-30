@@ -1,0 +1,22 @@
+dist
+node_modules
+
+# Local editor/tool settings (machine/session-specific, not part of the package)
+.claude/
+
+# Internal planning and build-instruction scratch material, not for a public community-node repo
+docs/superpowers/
+Claude.md
+AGENTS.md
+.agents/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+
+# Local env files
+.env
+.env.local
+
+# npm debug logs
+npm-debug.log*

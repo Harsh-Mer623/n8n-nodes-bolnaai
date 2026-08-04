@@ -20,7 +20,7 @@
 	},
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/harsh-mer623/n8n-nodes-bolnaai.git"
+		"url": "https://github.com/Harsh-Mer623/n8n-nodes-bolnaai.git"
 	},
 	"publishConfig": {
 		"access": "public"

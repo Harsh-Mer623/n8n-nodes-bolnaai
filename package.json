@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-bolnaai",
-	"version": "0.1.0",
+	"version": "1.0.0",
 	"description": "n8n community node for the Bolna Voice AI calling platform",
 	"license": "MIT",
 	"homepage": "https://www.npmjs.com/package/n8n-nodes-bolnaai",
